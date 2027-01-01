@@ -1,4 +1,12 @@
-body {
-    background-color: lightblue;
-    font-family: Arial;
-}
+# devops-github-practice
+
+This project is created for learning DevOps.
+
+## Topics Covered
+- Git
+- GitHub
+- Docker
+- CI/CD
+
+## Project Status
+Learning in progress.
