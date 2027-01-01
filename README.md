@@ -12,3 +12,4 @@ This project is created for learning DevOps.
 Learning in progress.
 iam learning devops
 pritam 
+singh
